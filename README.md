@@ -1,3 +1,6 @@
+INTEGRANTES: ISABELLE IANDOLO 
+             CARLOS CHAUCALA PARRAGA
+
 # Memory-M3
 En este tercer hito construiremos un juego de parejas clásico usando `pygame`, y le
 añadiremos **estadísticas de las partidas con el mismo formato que el examen práctico y
